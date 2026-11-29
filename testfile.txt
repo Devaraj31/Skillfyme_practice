@@ -11,3 +11,4 @@ Updated the security Group only to myip for port 8080
 Checking the Jenkins job trigger by commenting on 29th Nov
 Check the trigger now
 khftdsdfghj
+Now updated the security group rules for the Jenkins server.....
