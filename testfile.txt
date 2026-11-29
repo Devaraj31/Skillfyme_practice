@@ -12,3 +12,4 @@ Checking the Jenkins job trigger by commenting on 29th Nov
 Check the trigger now
 khftdsdfghj
 Now updated the security group rules for the Jenkins server.....
+Some text to test Trigger the jenkins job upon committing.
